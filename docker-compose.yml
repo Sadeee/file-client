@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  client:
+    build: .
+    container_name: file_client
+    volumes:
+      - clientvol:/clientdata
+    # no ports needed; it dials out to host.docker.internal:9000
+
+volumes:
+  clientvol:
+
